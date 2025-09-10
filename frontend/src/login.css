@@ -1,0 +1,54 @@
+.login-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #7f4b50, #f3f3f3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  /* max-width: 400px; */
+  width: 100%;
+  color: black;
+}
+
+.glass-input {
+  background: rgba(123, 80, 80, 0.25);
+  border: none;
+  border-radius: 8px;
+  color: #000;
+}
+
+.glass-input::placeholder {
+  color: #444;
+}
+
+.glass-button {
+  background-color: #001F54;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 10px;
+  font-weight: bold;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.glass-button:hover {
+  background-color: #004080;
+}
+
+.link-light {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.link-light:hover {
+  text-decoration: underline;
+}
